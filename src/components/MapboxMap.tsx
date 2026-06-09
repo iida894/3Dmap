@@ -83,7 +83,7 @@ export default function MapboxMap({ onBuildingClick }: MapboxMapProps) {
       );
 
       // クリックされた建物を入れるための空GeoJSON
-      const emptySelectedBuilding = {
+      const emptySelectedBuilding: GeoJSON.FeatureCollection = {
         type: "FeatureCollection",
         features: [],
       };
